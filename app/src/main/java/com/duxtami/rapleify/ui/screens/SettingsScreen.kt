@@ -47,7 +47,7 @@ import com.duxtami.rapleify.ui.components.groupItemShape
 import com.duxtami.rapleify.ui.components.relefyGlass
 import com.duxtami.rapleify.viewmodel.RapleifyUiState
 
-private const val RELEFY_GITHUB_URL = "https://github.com/rajibrdp/Relefy"
+private const val RELEFY_GITHUB_URL = "https://github.com/RajibHereTg/Relefy"
 private const val TELEGRAM_DEV_URL = "https://t.me/rajibhere"
 private const val ORIGINAL_RAPLEIFY_URL = "https://github.com/duxtami/Rapleify"
 
@@ -207,7 +207,7 @@ fun SettingsScreen(
                 )
                 ExpressiveActionRow(
                     title = "Relefy on GitHub",
-                    subtitle = "github.com/rajibrdp/Relefy",
+                    subtitle = "github.com/RajibHereTg/Relefy",
                     icon = Icons.AutoMirrored.TwoTone.OpenInNew,
                     shape = groupItemShape(1, 4),
                     onClick = { openUrl(RELEFY_GITHUB_URL) }

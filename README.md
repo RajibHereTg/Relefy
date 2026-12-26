@@ -9,11 +9,11 @@
     <img src="https://img.shields.io/badge/License-GPL--3.0-475B82?style=flat-square" alt="GPL-3.0" />
   </p>
   <p>
-    <a href="https://github.com/rajibrdp/Relefy/releases/latest">Download APK</a>
+    <a href="https://github.com/RajibHereTg/Relefy/releases/latest">Download APK</a>
     &nbsp;·&nbsp;
     <a href="https://t.me/rajibhere">Telegram (@rajibhere)</a>
     &nbsp;·&nbsp;
-    <a href="https://github.com/rajibrdp/Relefy/issues">Report Issue</a>
+    <a href="https://github.com/RajibHereTg/Relefy/issues">Report Issue</a>
   </p>
 </div>
 
@@ -45,7 +45,7 @@ It runs completely **offline and independent** (no `INTERNET` permission, no rem
 
 ## Setup in 30 Seconds
 
-1. Grab **`Relefy-v0.10-release.apk`** from the [Releases page](https://github.com/rajibrdp/Relefy/releases/latest) and install it.
+1. Grab **`Relefy-v0.10-release.apk`** from the [Releases page](https://github.com/RajibHereTg/Relefy/releases/latest) and install it.
 2. Start **Shizuku** via Wireless Debugging or ADB.
 3. Launch **Relefy**, approve the Shizuku prompt, and pick your status bar preferences.
 4. *(Tip)* Toggle Airplane mode once if your carrier badge takes a moment to redraw.
@@ -73,7 +73,7 @@ Cert SHA-256 : E3:11:64:14:56:F8:42:A5:C6:4F:47:58:55:E9:22:12:27:C3:64:77:E2:AE
 You'll need **JDK 17** and **Android SDK 35** (`build-tools 35.0.0`):
 
 ```bash
-git clone https://github.com/rajibrdp/Relefy.git
+git clone https://github.com/RajibHereTg/Relefy.git
 cd Relefy
 ./gradlew testDebugUnitTest assembleRelease
 ```
