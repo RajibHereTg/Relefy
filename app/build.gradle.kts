@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.android)
@@ -28,7 +30,7 @@ android {
         includeInBundle = false
     }
 
-    val keyProps = java.util.Properties()
+    val keyProps = Properties()
     val keyPropsFile = listOf(
         rootProject.file("key.properties"),
         file("/home/antigravity/Relefy_work/key.properties"),
