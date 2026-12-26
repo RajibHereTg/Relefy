@@ -1,79 +1,95 @@
-<p align="center">
-  <img src="app/src/main/res/drawable/relefy_logo.png" width="96" alt="Relefy Logo" />
-</p>
-
-<h1 align="center">Relefy v0.10</h1>
-
-<p align="center">
-  <strong>Liquid Glass + Material Two-Tone</strong> Android status bar &amp; 5G badge customizer.<br />
-  No root. No LSPosed. Powered by Shizuku.
-</p>
-
-<p align="center">
-  <a href="https://github.com/rajibrdp/Relefy/releases/latest"><strong>Download Latest APK</strong></a> ·
-  <a href="https://t.me/rajibhere"><strong>Telegram (@rajibhere)</strong></a> ·
-  <a href="LICENSE"><strong>GPL-3.0 License</strong></a>
-</p>
+<div align="center">
+  <img src="app/src/main/res/drawable/relefy_logo.png" width="92" alt="Relefy" />
+  <h1>Relefy</h1>
+  <p>Clean 5G &amp; status bar control for Android — rebuilt in <b>Liquid Glass</b> &amp; <b>Material Two-Tone</b>.</p>
+  <p>
+    <img src="https://img.shields.io/badge/Version-0.10-2E54DB?style=flat-square" alt="Version 0.10" />
+    <img src="https://img.shields.io/badge/Android-9%2B-0B6E8A?style=flat-square" alt="Android 9+" />
+    <img src="https://img.shields.io/badge/Root-Not%20Required-1C8A52?style=flat-square" alt="No Root" />
+    <img src="https://img.shields.io/badge/License-GPL--3.0-475B82?style=flat-square" alt="GPL-3.0" />
+  </p>
+  <p>
+    <a href="https://github.com/rajibrdp/Relefy/releases/latest">Download APK</a>
+    &nbsp;·&nbsp;
+    <a href="https://t.me/rajibhere">Telegram (@rajibhere)</a>
+    &nbsp;·&nbsp;
+    <a href="https://github.com/rajibrdp/Relefy/issues">Report Issue</a>
+  </p>
+</div>
 
 ---
 
-## Highlights (v0.10 Liquid Glass Edition)
+## Why Relefy?
 
-- **Liquid Glass UI Overhaul:** Luminous Sapphire / Electric Indigo / Aqua ambient radial-orb backdrop with translucent frosted glass cards and diagonal specular rim highlights across every screen (Light, Dark &amp; AMOLED modes).
-- **100% Google Material Two-Tone Icons:** Every icon across the entire app uses `Icons.TwoTone.*` / `Icons.AutoMirrored.TwoTone.*`.
-- **Floating Liquid Glass Capsule Dock:** Real-time backdrop blur &amp; AGSL lens refraction floating capsule navigation bar on Android 12+/13+ (with clean fallback on older/low-RAM devices and a standard tabs toggle in Settings).
-- **Clean Branding:** Dedicated `app.relefy.rajib` package ID (installs side-by-side cleanly) with the **R** logo and splash screen.
+Most status bar tweak utilities stop at functionality and ship plain black-and-white forms. **Relefy** pairs non-root Shizuku system controls with a full **Liquid Glass** interface — sapphire/indigo/aqua frosted surfaces, specular highlights, a floating glass capsule tab bar, and **100% Google Material Two-Tone icons** throughout every screen.
 
-## Features
+It runs completely **offline and independent** (no `INTERNET` permission, no remote auto-updater, no trackers, no root, no LSPosed).
 
-- **Clean `5G` badge:** Hide only the `+` in `5G+` / `5G++` while keeping signal bars, carrier aggregation, and real speeds untouched.
-- **Strict 5G mode:** Display `5G` only when actively connected to an NR cell.
-- **Per-SIM controls:** Configure SIM 1, SIM 2, or both simultaneously.
-- **Custom carrier label:** Per-SIM carrier provider name override for lock screen &amp; Quick Settings shade.
-- **Status bar toggles:** 17 real `icon_blacklist` icon toggles (VoLTE, VoWiFi, VoNR, Wi-Fi, Mobile, Clock, Battery, Bluetooth, Alarm, NFC, VPN, Auto-rotate, Hotspot, Data Saver, Headset, Cast, DND).
-- **Typography &amp; indicators:** System font weight (`Normal` / `Medium` / `Bold`), font scale (`0.85×`–`1.3×`), battery percentage, and clock seconds.
-- **Safe &amp; reversible:** All CarrierConfig overrides stay in memory (`persistent = false`) — restore defaults anytime or reboot.
-- **Built-in diagnostics:** Read-only device checks with one-tap log sharing.
-- **Honest limits:** Non-root boundaries are clearly documented in-app (no fake toggles).
+---
 
-## Quick Start
+## What You Get
 
-1. Download **`Relefy-v0.10-release.apk`** from [Releases](https://github.com/rajibrdp/Relefy/releases/latest).
-2. Install and start **Shizuku** (Wireless Debugging or ADB).
-3. Open **Relefy**, grant Shizuku permission, and choose your preferred mode (`5G` / Hide `+`).
-4. Toggle Airplane mode off/on once if the old carrier badge lingers.
+| Area | Details |
+| :--- | :--- |
+| **Visual System** | Translucent Liquid Glass cards with specular rim borders over an ambient radial-gradient canvas (Light, Dark &amp; AMOLED modes). |
+| **Icon Set** | Every icon in the app uses Google Material Two-Tone (`Icons.TwoTone.*`). |
+| **Navigation** | Floating Liquid Glass capsule dock with real-time backdrop blur &amp; AGSL lens refraction (Android 12+/13+), plus a toggle for classic tabs. |
+| **5G Badge Control** | Strip the extra `+` from `5G+` / `5G++` or enable Strict 5G display without touching signal bars or actual speeds. |
+| **Per-SIM Setup** | Apply changes to SIM 1, SIM 2, or both slots independently, including custom carrier text. |
+| **Icon Visibility** | Real `icon_blacklist` switches for VoLTE, VoWiFi, VoNR, Wi-Fi, Mobile, Clock, Battery, Bluetooth, Alarm, NFC, VPN, Rotate, Hotspot, Data Saver, Headset, Cast, and DND. |
+| **Text &amp; Clock** | System font weight presets (`Normal`, `Medium`, `Bold`), scale (`0.85×`–`1.3×`), battery percentage, and clock seconds. |
+| **Safety** | Overrides stay strictly in memory (`persistent = false`). One tap restores defaults, and a reboot always reverts cleanly. |
+| **Privacy** | Zero `INTERNET` permission. Everything stays on your phone. |
 
-*(In-memory CarrierConfig overrides reset after a reboot — just start Shizuku and tap Apply again.)*
+---
 
-## Signing Certificate
+## Setup in 30 Seconds
 
-Release APKs are signed with Relefy's permanent release keystore so future updates install in-place:
+1. Grab **`Relefy-v0.10-release.apk`** from the [Releases page](https://github.com/rajibrdp/Relefy/releases/latest) and install it.
+2. Start **Shizuku** via Wireless Debugging or ADB.
+3. Launch **Relefy**, approve the Shizuku prompt, and pick your status bar preferences.
+4. *(Tip)* Toggle Airplane mode once if your carrier badge takes a moment to redraw.
+
+> **Heads up:** Because overrides are intentionally non-persistent for safety, rebooting resets carrier flags — reopen Relefy with Shizuku active and tap Apply whenever you restart.
+
+---
+
+## App Identity &amp; Verification
+
+Relefy uses its own package name and signing key so it stays completely independent and updates cleanly in-place:
 
 ```text
-Package:      app.relefy.rajib
-Version:      0.10 (versionCode 10)
-Cert SHA-256: E3:11:64:14:56:F8:42:A5:C6:4F:47:58:55:E9:22:12:27:C3:64:77:E2:AE:B0:50:99:62:F9:6A:DB:6D:DB:97
+App Name     : Relefy
+Package ID   : app.relefy.rajib
+Version      : 0.10 (code 10)
+Permissions  : READ_PHONE_STATE (optional), ACCESS_NETWORK_STATE
+Cert SHA-256 : E3:11:64:14:56:F8:42:A5:C6:4F:47:58:55:E9:22:12:27:C3:64:77:E2:AE:B0:50:99:62:F9:6A:DB:6D:DB:97
 ```
 
-## Build from Source
+---
 
-Requirements: JDK 17 and Android SDK 35 (`build-tools 35.0.0`).
+## Build Locally
+
+You'll need **JDK 17** and **Android SDK 35** (`build-tools 35.0.0`):
 
 ```bash
+git clone https://github.com/rajibrdp/Relefy.git
+cd Relefy
 ./gradlew testDebugUnitTest assembleRelease
 ```
 
-## Credits &amp; Special Thanks
+Signed release builds pick up `RELEASE_KEYSTORE_*` environment variables automatically (or fall back to the debug keystore for local testing).
 
-- **Developer:** Telegram [@rajibhere](https://t.me/rajibhere)
-- **Special Thanks:** Huge thanks to **Duxtami** and [**Rapleify**](https://github.com/duxtami/Rapleify) (GPL-3.0) for the original CarrierConfig override engine, Android 16 Shizuku Shell Bridge, and UI foundation that Relefy builds upon and redesigns.
-- [Shizuku API](https://github.com/RikkaApps/Shizuku-API) (Apache 2.0)
-- [HiddenApiBypass](https://github.com/LSPosed/AndroidHiddenApiBypass) (Apache 2.0)
-- [CarrierVanityName](https://github.com/nullbytepl/CarrierVanityName) — inspiration for custom carrier name override
-- [Brik](https://github.com/Hotaro26/brik), [backdrop &amp; Capsule](https://github.com/Kyant0), and [compose-floating-tab-bar](https://github.com/elyesmansour/compose-floating-tab-bar) (Apache 2.0)
-- Jetpack Compose, Material 3 &amp; DataStore (Apache 2.0)
-- Google Sans Flex (SIL Open Font License 1.1)
+---
+
+## Special Thanks &amp; Attribution
+
+- **Developer / Maintainer:** Rajib — Telegram [@rajibhere](https://t.me/rajibhere)
+- **Special Thanks:** [**Duxtami / Rapleify**](https://github.com/duxtami/Rapleify) (GPL-3.0) — the original CarrierConfig &amp; Shizuku backend engine that Relefy credits and builds on independently.
+- **Open-Source Stack:** [Shizuku API](https://github.com/RikkaApps/Shizuku-API), [HiddenApiBypass](https://github.com/LSPosed/AndroidHiddenApiBypass), [CarrierVanityName](https://github.com/nullbytepl/CarrierVanityName) (idea credit), [Brik](https://github.com/Hotaro26/brik), [Kyant0 backdrop &amp; Capsule](https://github.com/Kyant0), [compose-floating-tab-bar](https://github.com/elyesmansour/compose-floating-tab-bar), Jetpack Compose &amp; Material 3, and Google Sans Flex.
+
+---
 
 ## License
 
-Licensed under the **GNU General Public License v3.0 or later** ([`GPL-3.0-or-later`](LICENSE)).
+Released under the **GNU General Public License v3.0 or later** — see [LICENSE](LICENSE).
